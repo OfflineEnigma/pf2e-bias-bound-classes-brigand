@@ -12,6 +12,11 @@
         "id": "pf2e",
         "type": "system",
         "compatibility": {}
+      },
+      {
+        "id": "sf2e",
+        "type": "system",
+        "compatibility": {}
       }
     ]
   },
@@ -46,7 +51,9 @@
           "sorting": "a",
           "packs": [
             "feats",
-            "abilities"
+            "abilities",
+            "sf2e-feats",
+            "sf2e-abilities"
           ],
           "folders": [],
           "color": null
@@ -73,6 +80,28 @@
       "path": "packs/abilities",
       "type": "Item",
       "system": "pf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "sf2e-feats",
+      "label": "Feats",
+      "path": "packs/sf2e-feats",
+      "type": "Item",
+      "system": "sf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "sf2e-abilities",
+      "label": "Abilities",
+      "path": "packs/sf2e-abilities",
+      "type": "Item",
+      "system": "sf2e",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
